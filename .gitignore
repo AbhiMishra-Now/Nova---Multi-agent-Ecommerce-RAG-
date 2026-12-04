@@ -37,7 +37,6 @@ starter/agentcore/cdk/dist/
 starter/build/
 payload.json
 response.json
-starter/SCREENSHOTS/
 
 # OS & Editor
 .DS_Store

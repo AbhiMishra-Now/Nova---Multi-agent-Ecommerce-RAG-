@@ -62,6 +62,7 @@ Nova/
     │   └── cleanup.py                     # Full AWS resource teardown script
     ├── agentcore/                         # AgentCore CLI project template & CDK stack
     ├── diagrams/                          # Architecture & request flow diagrams
+    ├── SCREENSHOTS/                       # Verification screenshots (120/120 tests, KBs, X-Ray Service Map)
     └── tests/
         └── test_agent.py                  # Automated validation suite (120 pts)
 ```
@@ -103,4 +104,4 @@ Nova/
 
 ## Security & Secrets Hygiene
 
-All sensitive and account-specific files are excluded via `.gitignore` and never committed, including `.env`, `starter/agentcore/agentcore.json`, `starter/agentcore/aws-targets.json`, `starter/agentcore/.cli/`, `starter/SCREENSHOTS/`, `starter/build/`, and local virtual environments.
+All sensitive and account-specific config files are excluded via `.gitignore` and never committed, including `.env`, `starter/agentcore/agentcore.json`, `starter/agentcore/aws-targets.json`, `starter/agentcore/.cli/`, `starter/build/`, and local virtual environments.
