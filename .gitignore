@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+venv/
+.venv/
+
+# Secrets, Credentials & Environment Files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+*credentials*
+
+# Account-specific AgentCore Deployment Config & State
+starter/agentcore/agentcore.json
+starter/agentcore/aws-targets.json
+starter/agentcore/.cli/
+starter/agentcore/.cache/
+starter/agentcore/agentcore_runtime/
+starter/agentcore/*.zip
+starter/agentcore/.env.local
+starter/agentcore/cdk/node_modules/
+starter/agentcore/cdk/cdk.out/
+starter/agentcore/cdk/dist/
+
+# Build, Runtime & Test Artifacts
+starter/build/
+payload.json
+response.json
+starter/SCREENSHOTS/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.claude/
